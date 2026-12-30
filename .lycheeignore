@@ -4,3 +4,6 @@
 
 # Medium returns 403 to automated requests
 ^https://medium\.com/nextdns/cname-cloaking-the-dangerous-disguise-of-third-party-trackers-195205dc522a
+
+# Brave's help center returns 403 to automated requests
+^https://support\.brave\.com/hc/en-us/articles/360022973471-What-is-Shields-
